@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Books - RentBook</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <span class="logo-icon">📚</span>
+                    <span class="logo-text">RentBook</span>
+                </div>
+                <nav class="nav">
+                    <a href="index.html" class="nav-link">Home</a>
+                    <a href="books.html" class="nav-link active">Books</a>
+                    <a href="rentals.html" class="nav-link">My Rentals</a>
+                    <a href="login.html" class="nav-link">Login</a>
+                </nav>
+                <div class="user-info" id="userInfo" style="display: none;">
+                    <span id="userName"></span>
+                    <button class="btn-logout" onclick="logout()">Logout</button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Books Section -->
+    <section class="books-section">
+        <div class="container">
+            <h1 class="page-title">Browse Books</h1>
+            <p class="page-subtitle">Discover your next favorite book from our extensive collection</p>
+
+            <!-- Search Bar -->
+            <div class="search-container">
+                <input type="text" id="searchInput" class="search-input"
+                    placeholder="Search books by title, author, or genre..." onkeyup="filterBooks()">
+                <button class="search-btn" onclick="filterBooks()">🔍</button>
+            </div>
+
+            <!-- Filter Section -->
+            <div class="filters">
+                <select id="genreFilter" class="filter-select" onchange="filterBooks()">
+                    <option value="">All Genres</option>
+                    <option value="Fiction">Fiction</option>
+                    <option value="Science Fiction">Science Fiction</option>
+                    <option value="Mystery">Mystery</option>
+                    <option value="Romance">Romance</option>
+                    <option value="Biography">Biography</option>
+                </select>
+
+                <select id="availabilityFilter" class="filter-select" onchange="filterBooks()">
+                    <option value="">All Books</option>
+                    <option value="available">Available Only</option>
+                    <option value="rented">Rented Only</option>
+                </select>
+            </div>
+
+            <!-- Books Grid -->
+            <div class="books-grid" id="booksGrid">
+                <!-- Books will be dynamically inserted here -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 RentBook. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="js/books.js"></script>
+    <script src="js/main.js"></script>
+</body>
+
+</html>
