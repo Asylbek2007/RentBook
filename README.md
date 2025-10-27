@@ -119,7 +119,8 @@ Edit `js/main.js` and add to the `booksData` array:
     title: "Book Title",
     author: "Author Name",
     price: 6.99,
-    genre: "Genre",
+    genre: "Genre",<img width="1470" height="956" alt="Снимок экрана 2025-10-27 в 14 07 40" src="https://github.com/user-attachments/assets/67d40ef2-801b-4341-8160-b92737c78d0f" />
+
     available: true
 }
 ```
@@ -143,3 +144,10 @@ Feel free to fork and modify this project for your own use!
 ---
 
 **Enjoy renting books! 📚**
+
+
+
+
+<img width="1470" height="956" alt="Снимок экрана 2025-10-27 в 14 07 35" src="https://github.com/user-attachments/assets/a6501ad4-bd18-4f1b-acbb-3344234c42f9" />
+<img width="1470" height="956" alt="Снимок экрана 2025-10-27 в 14 07 29" src="https://github.com/user-attachments/assets/89d342c2-4150-4017-8817-8a1ba96351e4" />
+<img width="1470" height="956" alt="Снимок экрана 2025-10-27 в 14 07 22" src="https://github.com/user-attachments/assets/1a6982c9-d295-4983-8120-ff6bd1139f29" />
